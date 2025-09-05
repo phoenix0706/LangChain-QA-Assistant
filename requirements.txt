@@ -1,0 +1,6 @@
+langchain
+openai
+streamlit
+langchain-openai
+dotenv
+langchain[mistralai]
